@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout - ShopEase</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <div class="logo">
+            🛒 ShopEase
+        </div>
+
+    </header>
+
+
+    <main class="checkout-page">
+
+        <h1>Checkout</h1>
+
+
+        <div class="checkout-layout">
+
+
+            <!-- Shipping -->
+
+            <section class="checkout-form">
+
+                <h2>Shipping Address</h2>
+
+                <form id="checkout-form">
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Full Name"
+                        required>
+
+                    <input
+                        type="text"
+                        id="address"
+                        placeholder="Address"
+                        required>
+
+                    <input
+                        type="text"
+                        id="city"
+                        placeholder="City"
+                        required>
+
+                    <input
+                        type="text"
+                        id="state"
+                        placeholder="State"
+                        required>
+
+                    <input
+                        type="text"
+                        id="pincode"
+                        placeholder="PIN Code"
+                        required>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        placeholder="Phone Number"
+                        required>
+
+
+                    <h2>Payment Method</h2>
+
+                    <label class="payment-option">
+
+                        <input
+                            type="radio"
+                            name="payment"
+                            value="cod"
+                            checked>
+
+                        Cash on Delivery
+
+                    </label>
+
+
+                    <label class="payment-option">
+
+                        <input
+                            type="radio"
+                            name="payment"
+                            value="online">
+
+                        Online Payment
+
+                    </label>
+
+
+                    <button
+                        type="submit"
+                        class="btn">
+
+                        Place Order
+
+                    </button>
+
+                </form>
+
+            </section>
+
+
+            <!-- Summary -->
+
+            <section class="checkout-summary">
+
+                <h2>Order Summary</h2>
+
+                <div id="checkout-items">
+
+                    <!-- Items -->
+
+                </div>
+
+                <hr>
+
+                <h3>
+                    Total:
+                    <span id="checkout-total">
+                        ₹0
+                    </span>
+                </h3>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <script src="js/checkout.js"></script>
+
+</body>
+
+</html>

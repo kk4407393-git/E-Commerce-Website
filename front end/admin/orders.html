@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Manage Orders - ShopEase Admin</title>
+
+    <link rel="stylesheet"
+        href="../css/style.css">
+
+    <link rel="stylesheet"
+        href="../css/admin.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="admin-navbar">
+
+        <div class="admin-logo">
+
+            <i class="fa-solid fa-cart-shopping"></i>
+
+            ShopEase Admin
+
+        </div>
+
+
+        <nav>
+
+            <a href="dashboard.html">
+
+                <i class="fa-solid fa-chart-line"></i>
+
+                Dashboard
+
+            </a>
+
+
+            <a href="products.html">
+
+                <i class="fa-solid fa-box"></i>
+
+                Products
+
+            </a>
+
+
+            <a href="orders.html" class="active">
+
+                <i class="fa-solid fa-truck"></i>
+
+                Orders
+
+            </a>
+
+
+            <a href="../index.html">
+
+                <i class="fa-solid fa-store"></i>
+
+                View Store
+
+            </a>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- ================= MAIN ================= -->
+
+    <main class="admin-container">
+
+
+        <!-- PAGE HEADER -->
+
+        <div class="admin-page-header">
+
+            <div>
+
+                <h1>
+                    Manage Orders
+                </h1>
+
+                <p>
+                    View and manage customer orders.
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ================= ORDER STATISTICS ================= -->
+
+        <section class="order-statistics">
+
+
+            <div class="order-stat-card">
+
+                <div class="stat-icon">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </div>
+
+                <div>
+
+                    <p>
+                        Total Orders
+                    </p>
+
+                    <h2 id="total-orders">
+                        0
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="order-stat-card">
+
+                <div class="stat-icon">
+                    <i class="fa-solid fa-clock"></i>
+                </div>
+
+                <div>
+
+                    <p>
+                        Pending
+                    </p>
+
+                    <h2 id="pending-orders">
+                        0
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="order-stat-card">
+
+                <div class="stat-icon">
+                    <i class="fa-solid fa-truck"></i>
+                </div>
+
+                <div>
+
+                    <p>
+                        Shipped
+                    </p>
+
+                    <h2 id="shipped-orders">
+                        0
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="order-stat-card">
+
+                <div class="stat-icon">
+                    <i class="fa-solid fa-circle-check"></i>
+                </div>
+
+                <div>
+
+                    <p>
+                        Delivered
+                    </p>
+
+                    <h2 id="delivered-orders">
+                        0
+                    </h2>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= FILTERS ================= -->
+
+        <section class="admin-tools">
+
+
+            <div class="admin-search">
+
+                <i class="fa-solid fa-search"></i>
+
+                <input
+                    type="text"
+                    id="order-search"
+                    placeholder="Search by order ID or customer...">
+
+            </div>
+
+
+            <select id="order-status-filter">
+
+                <option value="all">
+                    All Orders
+                </option>
+
+                <option value="Pending">
+                    Pending
+                </option>
+
+                <option value="Processing">
+                    Processing
+                </option>
+
+                <option value="Shipped">
+                    Shipped
+                </option>
+
+                <option value="Out for Delivery">
+                    Out for Delivery
+                </option>
+
+                <option value="Delivered">
+                    Delivered
+                </option>
+
+                <option value="Cancelled">
+                    Cancelled
+                </option>
+
+            </select>
+
+        </section>
+
+
+
+        <!-- ================= ORDERS TABLE ================= -->
+
+        <section class="admin-table-container">
+
+            <table class="admin-table">
+
+                <thead>
+
+                    <tr>
+
+                        <th>
+                            Order ID
+                        </th>
+
+                        <th>
+                            Customer
+                        </th>
+
+                        <th>
+                            Date
+                        </th>
+
+                        <th>
+                            Items
+                        </th>
+
+                        <th>
+                            Total
+                        </th>
+
+                        <th>
+                            Payment
+                        </th>
+
+                        <th>
+                            Status
+                        </th>
+
+                        <th>
+                            Action
+                        </th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody id="orders-table-body">
+
+                    <!-- Orders loaded using JavaScript -->
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- ================= ORDER DETAILS MODAL ================= -->
+
+    <div
+        id="order-modal"
+        class="modal"
+        style="display: none;">
+
+        <div class="modal-content">
+
+
+            <div class="modal-header">
+
+                <h2>
+                    Order Details
+                </h2>
+
+                <button
+                    class="close-btn"
+                    onclick="closeOrderModal()">
+
+                    <i class="fa-solid fa-xmark"></i>
+
+                </button>
+
+            </div>
+
+
+            <div id="order-details">
+
+                <!-- Order details loaded here -->
+
+            </div>
+
+
+            <div class="modal-footer">
+
+                <button
+                    class="cancel-btn"
+                    onclick="closeOrderModal()">
+
+                    Close
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <script src="../js/admin.js"></script>
+
+</body>
+
+</html>
