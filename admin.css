@@ -1,0 +1,450 @@
+/* ================= ADMIN NAVBAR ================= */
+
+.admin-navbar {
+    min-height: 70px;
+    padding: 0 6%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: #111827;
+    color: white;
+}
+
+.admin-logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.admin-logo i {
+    margin-right: 8px;
+}
+
+.admin-navbar nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.admin-navbar nav a {
+    color: #d1d5db;
+}
+
+.admin-navbar nav a:hover,
+.admin-navbar nav a.active {
+    color: white;
+}
+
+
+/* ================= CONTAINER ================= */
+
+.admin-container {
+    padding: 50px 7%;
+}
+
+
+/* ================= HEADER ================= */
+
+.admin-page-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 30px;
+}
+
+.admin-page-header h1 {
+    margin-bottom: 8px;
+}
+
+
+/* ================= FORM ================= */
+
+.admin-form-section {
+    background: white;
+
+    padding: 30px;
+
+    margin-bottom: 30px;
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.form-header {
+    display: flex;
+    justify-content: space-between;
+
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+
+    font-weight: 600;
+
+    margin-bottom: 7px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+
+    padding: 12px;
+
+    border: 1px solid #ddd;
+
+    border-radius: 6px;
+
+    font-size: 15px;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 10px;
+
+    margin-top: 20px;
+}
+
+.cancel-btn,
+.close-btn {
+    border: none;
+
+    padding: 11px 20px;
+
+    border-radius: 6px;
+
+    background: #e5e7eb;
+
+    cursor: pointer;
+}
+
+.close-btn {
+    padding: 7px 12px;
+}
+
+
+/* ================= SEARCH ================= */
+
+.admin-tools {
+    display: flex;
+
+    gap: 15px;
+
+    margin-bottom: 25px;
+}
+
+.admin-search {
+    flex: 1;
+
+    position: relative;
+}
+
+.admin-search input {
+    width: 100%;
+
+    padding: 12px 15px 12px 40px;
+
+    border: 1px solid #ddd;
+
+    border-radius: 7px;
+}
+
+.admin-search i {
+    position: absolute;
+
+    left: 15px;
+    top: 13px;
+
+    color: #777;
+}
+
+.admin-tools select {
+    min-width: 180px;
+
+    padding: 12px;
+
+    border: 1px solid #ddd;
+
+    border-radius: 7px;
+}
+
+
+/* ================= TABLE ================= */
+
+.admin-table-container {
+    background: white;
+
+    border-radius: 10px;
+
+    overflow-x: auto;
+
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.admin-table {
+    width: 100%;
+
+    border-collapse: collapse;
+}
+
+.admin-table th,
+.admin-table td {
+    padding: 15px;
+
+    text-align: left;
+
+    border-bottom: 1px solid #eee;
+}
+
+.admin-table th {
+    background: #f9fafb;
+
+    font-size: 14px;
+}
+
+.admin-table img {
+    width: 60px;
+    height: 60px;
+
+    object-fit: cover;
+
+    border-radius: 6px;
+}
+
+
+/* ================= STATUS ================= */
+
+.status {
+    display: inline-block;
+
+    padding: 6px 10px;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+
+    font-weight: 600;
+}
+
+.status-active {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.status-pending {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.status-processing {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.status-shipped {
+    background: #e0e7ff;
+    color: #4338ca;
+}
+
+.status-delivered {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.status-cancelled {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+
+/* ================= ACTION BUTTONS ================= */
+
+.action-btn {
+    border: none;
+
+    padding: 7px 10px;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+
+    margin-right: 5px;
+}
+
+.edit-btn {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.delete-btn {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.view-btn {
+    background: #e0e7ff;
+    color: #4338ca;
+}
+
+
+/* ================= ORDER STATISTICS ================= */
+
+.order-statistics {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 20px;
+
+    margin-bottom: 30px;
+}
+
+.order-stat-card {
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 10px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.stat-icon {
+    width: 50px;
+    height: 50px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #eff6ff;
+
+    color: #2563eb;
+
+    border-radius: 10px;
+
+    font-size: 20px;
+}
+
+
+/* ================= MODAL ================= */
+
+.modal {
+    position: fixed;
+
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.5);
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    z-index: 2000;
+}
+
+.modal-content {
+    width: 90%;
+    max-width: 600px;
+
+    max-height: 90vh;
+
+    overflow-y: auto;
+
+    background: white;
+
+    border-radius: 10px;
+
+    padding: 30px;
+}
+
+.modal-header {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 20px;
+}
+
+.modal-footer {
+    margin-top: 25px;
+
+    text-align: right;
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 900px) {
+
+    .admin-navbar {
+        flex-direction: column;
+
+        gap: 15px;
+
+        padding: 20px;
+    }
+
+    .admin-navbar nav {
+        flex-wrap: wrap;
+
+        justify-content: center;
+    }
+
+    .order-statistics {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .admin-container {
+        padding: 30px 4%;
+    }
+
+    .admin-page-header {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 15px;
+    }
+
+    .admin-tools {
+        flex-direction: column;
+    }
+
+    .admin-tools select {
+        width: 100%;
+    }
+
+    .order-statistics {
+        grid-template-columns: 1fr;
+    }
+
+}
